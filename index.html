@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Hub</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Recipe<span>Hub</span></div>
+        <ul class="nav-links">
+            <li><a href="#recipes">Recipes</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Cook Smart, Eat Healthy</h1>
+            <p>Discover delicious recipes made simple and elegant.</p>
+            <button>Explore Recipes</button>
+        </div>
+    </section>
+
+    <!-- RECIPES -->
+    <section id="recipes" class="recipes-section">
+        <h2>Our Top Recipes</h2>
+
+        <div class="recipes-container"></div>
+    </section>
+
+    <!-- POPUP -->
+    <div id="popup" class="popup hidden">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup()">&times;</span>
+
+            <h2 id="popup-title"></h2>
+            <img id="popup-img">
+            <p id="popup-desc"></p>
+
+            <h3>Recipe Steps:</h3>
+            <p id="popup-steps"></p>
+        </div>
+    </div>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="reviews">
+        <h2>What Our Customers Say</h2>
+
+        <div class="review-box">
+            <p>“The recipes are easy and delicious. My family loved the pasta!”</p>
+            <h4>- Sarah</h4>
+        </div>
+
+        <div class="review-box">
+            <p>“Clean UI and great step-by-step instructions. Highly recommended!”</p>
+            <h4>- Akash</h4>
+        </div>
+
+        <div class="review-box">
+            <p>“I learned more cooking in a week than in months!”</p>
+            <h4>- Priya</h4>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <p>© 2026 RecipeHub | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
